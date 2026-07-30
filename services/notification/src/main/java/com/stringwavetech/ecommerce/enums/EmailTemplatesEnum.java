@@ -1,0 +1,20 @@
+package com.stringwavetech.ecommerce.enums;
+
+import lombok.Getter;
+
+public enum EmailTemplatesEnum {
+
+    PAYMENT_CONFIRMATION("payment-confirmation.html", "Payment successfully processed"),
+    ORDER_CONFIRMATION("order-confirmation.html", "Order confirmation");
+
+    @Getter
+    private final String template;
+    @Getter
+    private final String subject;
+
+
+    EmailTemplatesEnum(String template, String subject) {
+        this.template = template;
+        this.subject = subject;
+    }
+}
