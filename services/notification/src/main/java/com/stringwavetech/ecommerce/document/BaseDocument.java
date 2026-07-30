@@ -10,6 +10,7 @@ import org.springframework.data.mongodb.core.mapping.Field;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
+import java.util.UUID;
 
 @Getter
 @Setter
@@ -18,7 +19,7 @@ public abstract class BaseDocument implements Serializable {
     protected static final String PREFIX = "notification__";
 
     @Id
-    private String id;
+    private UUID id;
 
     @Version
     private Long version;
