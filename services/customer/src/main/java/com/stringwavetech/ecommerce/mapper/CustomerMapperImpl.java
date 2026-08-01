@@ -33,7 +33,7 @@ public class CustomerMapperImpl implements CustomerMapper {
         }
 
         return new CustomerResponseModel(
-                customer.getId(),
+                customer.getId().toString(),
                 customer.getFirstname(),
                 customer.getLastname(),
                 customer.getEmail(),
