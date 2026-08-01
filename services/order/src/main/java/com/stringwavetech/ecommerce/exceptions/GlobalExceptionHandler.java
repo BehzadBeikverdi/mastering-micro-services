@@ -10,7 +10,6 @@ import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
-import org.springframework.web.servlet.resource.NoResourceFoundException;
 
 import java.util.List;
 import java.util.Map;
@@ -77,14 +76,14 @@ public class GlobalExceptionHandler {
 
     // --- 404 NOT FOUND ---
 
-    @ExceptionHandler(NoResourceFoundException.class)
-    public ResponseEntity<BaseResponseModel<Void>> handleNoResourceFoundException(NoResourceFoundException ex) {
-        log.warn("Resource not found: {}", ex.getMessage());
-        return new ResponseEntity<>(
-                BaseResponseModel.<Void>error("NOT_FOUND",  null),
-                HttpStatus.NOT_FOUND
-        );
-    }
+//    @ExceptionHandler(NoResourceFoundException.class)
+//    public ResponseEntity<BaseResponseModel<Void>> handleNoResourceFoundException(NoResourceFoundException ex) {
+//        log.warn("Resource not found: {}", ex.getMessage());
+//        return new ResponseEntity<>(
+//                BaseResponseModel.<Void>error("NOT_FOUND",  null),
+//                HttpStatus.NOT_FOUND
+//        );
+//    }
 
     @ExceptionHandler(NotFoundException.class)
     public ResponseEntity<BaseResponseModel<Void>> handleNotFoundException(NotFoundException ex) {
