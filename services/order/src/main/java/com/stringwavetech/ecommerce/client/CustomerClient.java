@@ -13,6 +13,8 @@ import java.util.Optional;
 )
 public interface CustomerClient {
 
-    @GetMapping("/{customer-id}")
-    Optional<CustomerResponseModel> findCustomerById(@PathVariable("customer-id") String customerId);
+    @GetMapping("/{customerId}")
+    Optional<CustomerResponseModel> findCustomerById(
+            @PathVariable String customerId
+    );
 }

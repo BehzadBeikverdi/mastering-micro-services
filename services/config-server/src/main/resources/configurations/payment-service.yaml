@@ -2,13 +2,13 @@ server:
   port: 8060
 spring:
   datasource:
+    url: jdbc:postgresql://localhost:5433/payment
+    username: POSTGRES_USER
+    password: POSTGRES_PASSWORD
     driver-class-name: org.postgresql.Driver
-    url: jdbc:postgresql://localhost:5432/payment
-    username: postgres
-    password: postgres
   jpa:
     hibernate:
-      ddl-auto: create
+      ddl-auto: update
     database: postgresql
     database-platform: org.hibernate.dialect.PostgreSQLDialect
 

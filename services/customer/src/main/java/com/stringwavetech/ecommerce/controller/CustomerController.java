@@ -41,9 +41,10 @@ public class CustomerController {
         return service.getCustomer(customerId);
     }
 
-    @GetMapping("/{customerId}")
-    public BaseResponseModel<Boolean> findCustomer(@PathVariable @Valid String customerId) {
-
+    @GetMapping("/{customerId}/exists")
+    public BaseResponseModel<Boolean> findCustomer(
+            @PathVariable @Valid String customerId
+    ) {
         return service.findCustomer(customerId);
     }
 
