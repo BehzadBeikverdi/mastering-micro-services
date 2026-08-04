@@ -19,7 +19,7 @@ public abstract class BaseDocument implements Serializable {
     protected static final String PREFIX = "customer__";
 
     @Id
-    private UUID id;
+    private UUID id = UUID.randomUUID();
 
     @Version
     private Long version;
